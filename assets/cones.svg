@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 82 48" stroke="#ffac77" fill="none" stroke-width="1.15" stroke-linecap="round">
+<ellipse cx="18" cy="27.4" rx="3.2" ry="1.06" opacity="0.41"/>
+<ellipse cx="18" cy="30.8" rx="6.4" ry="2.12" opacity="0.54"/>
+<ellipse cx="18" cy="34.2" rx="9.6" ry="3.1799999999999997" opacity="0.67"/>
+<ellipse cx="18" cy="37.6" rx="12.8" ry="4.24" opacity="0.80"/>
+<ellipse cx="18" cy="41.0" rx="16.0" ry="5.3" opacity="0.93"/>
+<path opacity="1.00" d="M2.00,7.00 18.00,24.00 2.00,41.00"/>
+<path opacity="1.00" d="M34.00,7.00 18.00,24.00 34.00,41.00"/>
+<ellipse cx="18" cy="20.6" rx="3.2" ry="1.06" opacity="0.41"/>
+<ellipse cx="18" cy="17.2" rx="6.4" ry="2.12" opacity="0.54"/>
+<ellipse cx="18" cy="13.8" rx="9.6" ry="3.1799999999999997" opacity="0.67"/>
+<ellipse cx="18" cy="10.399999999999999" rx="12.8" ry="4.24" opacity="0.80"/>
+<ellipse cx="18" cy="7.0" rx="16.0" ry="5.3" opacity="0.93"/>
+<path opacity="1.00" d="M2.00,7.00 18.00,24.00 2.00,41.00"/>
+<path opacity="1.00" d="M34.00,7.00 18.00,24.00 34.00,41.00"/>
+<ellipse cx="55" cy="27.4" rx="3.2" ry="1.06" opacity="0.41"/>
+<ellipse cx="55" cy="30.8" rx="6.4" ry="2.12" opacity="0.54"/>
+<ellipse cx="55" cy="34.2" rx="9.6" ry="3.1799999999999997" opacity="0.67"/>
+<ellipse cx="55" cy="37.6" rx="12.8" ry="4.24" opacity="0.80"/>
+<ellipse cx="55" cy="41.0" rx="16.0" ry="5.3" opacity="0.93"/>
+<path opacity="1.00" d="M39.00,7.00 55.00,24.00 39.00,41.00"/>
+<path opacity="1.00" d="M71.00,7.00 55.00,24.00 71.00,41.00"/>
+<ellipse cx="55" cy="20.6" rx="3.2" ry="1.06" opacity="0.41"/>
+<ellipse cx="55" cy="17.2" rx="6.4" ry="2.12" opacity="0.54"/>
+<ellipse cx="55" cy="13.8" rx="9.6" ry="3.1799999999999997" opacity="0.67"/>
+<ellipse cx="55" cy="10.399999999999999" rx="12.8" ry="4.24" opacity="0.80"/>
+<ellipse cx="55" cy="7.0" rx="16.0" ry="5.3" opacity="0.93"/>
+<path opacity="1.00" d="M39.00,7.00 55.00,24.00 39.00,41.00"/>
+<path opacity="1.00" d="M71.00,7.00 55.00,24.00 71.00,41.00"/>
+</svg>
